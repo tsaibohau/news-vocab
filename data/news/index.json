@@ -23,6 +23,21 @@
  },
  "items": [
   {
+   "id": "ey-1731cf3684",
+   "source": "ey",
+   "title": "Enhanced anti-fraud guidelines to boost fraud prevention and victim support",
+   "date": "2026-12-03",
+   "words": 293,
+   "ngsl": 84.9,
+   "known": {
+    "500": 56.4,
+    "1000": 70.7,
+    "1500": 75.3,
+    "2000": 79.2,
+    "2500": 80.7
+   }
+  },
+  {
    "id": "ey-79c56f95ed",
    "source": "ey",
    "title": "Taiwan confident of securing 15% non-stacking US tariff rate",
