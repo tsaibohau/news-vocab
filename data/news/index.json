@@ -23,6 +23,21 @@
  },
  "items": [
   {
+   "id": "ey-2d681732ac",
+   "source": "ey",
+   "title": "Cabinet presents updated action plan to strengthen human rights protections",
+   "date": "2026-12-10",
+   "words": 222,
+   "ngsl": 89.5,
+   "known": {
+    "500": 65.3,
+    "1000": 74.2,
+    "1500": 78.4,
+    "2000": 84.7,
+    "2500": 86.8
+   }
+  },
+  {
    "id": "mofa-29ecc363e7",
    "source": "mofa",
    "title": "MOFA and MOHW hold fourth Medical and Health Diplomacy Advisory Group meeting",
@@ -35,6 +50,21 @@
     "1500": 72,
     "2000": 77.7,
     "2500": 85.4
+   }
+  },
+  {
+   "id": "ey-91fd736677",
+   "source": "ey",
+   "title": "Premier Cho Jung-tai receives WMA, TMA medical association delegation",
+   "date": "2026-12-04",
+   "words": 264,
+   "ngsl": 88,
+   "known": {
+    "500": 69.3,
+    "1000": 76.9,
+    "1500": 80,
+    "2000": 83.1,
+    "2500": 87.6
    }
   },
   {
