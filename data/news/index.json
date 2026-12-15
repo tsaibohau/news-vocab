@@ -1071,21 +1071,6 @@
     "2000": 80.7,
     "2500": 84.4
    }
-  },
-  {
-   "id": "mofa-b8aac3c08b",
-   "source": "mofa",
-   "title": "MOFA response to European Parliament resolution affirming Taiwan’s democratic defense resilience and calling for deeper Taiwan-Europe cooperation",
-   "date": "2026-09-16",
-   "words": 310,
-   "ngsl": 85.8,
-   "known": {
-    "500": 58.5,
-    "1000": 64.2,
-    "1500": 74.8,
-    "2000": 79.7,
-    "2500": 83.7
-   }
   }
  ]
 }
