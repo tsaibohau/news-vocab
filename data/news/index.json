@@ -1041,36 +1041,6 @@
     "2000": 79.5,
     "2500": 86.2
    }
-  },
-  {
-   "id": "mofa-67baf2cfd6",
-   "source": "mofa",
-   "title": "MOFA response to European Parliament resolution recognizing Taiwan’s experience in defense resilience and urging expanded Taiwan-Europe cooperation",
-   "date": "2026-09-17",
-   "words": 299,
-   "ngsl": 85.7,
-   "known": {
-    "500": 57,
-    "1000": 66.5,
-    "1500": 74.1,
-    "2000": 79.7,
-    "2500": 83.7
-   }
-  },
-  {
-   "id": "ey-a6ae3e9d52",
-   "source": "ey",
-   "title": "New Health Coin policy promotes healthy habits, ‘Healthy Taiwan’ vision",
-   "date": "2026-09-17",
-   "words": 248,
-   "ngsl": 86.8,
-   "known": {
-    "500": 56.6,
-    "1000": 68.4,
-    "1500": 74.5,
-    "2000": 80.7,
-    "2500": 84.4
-   }
   }
  ]
 }
