@@ -1026,36 +1026,6 @@
     "2000": 84.5,
     "2500": 86.2
    }
-  },
-  {
-   "id": "mofa-f994e0b6b1",
-   "source": "mofa",
-   "title": "MOFA response to false claims made by China following summit between US President Trump and Chinese leader Xi",
-   "date": "2026-09-25",
-   "words": 443,
-   "ngsl": 89.9,
-   "known": {
-    "500": 66.2,
-    "1000": 75.5,
-    "1500": 83.9,
-    "2000": 86.5,
-    "2500": 87.6
-   }
-  },
-  {
-   "id": "mofa-a8ed421c1d",
-   "source": "mofa",
-   "title": "MOFA response to UNGA statement by Czech President Pavel that UN principles matter across Taiwan Strait",
-   "date": "2026-09-25",
-   "words": 234,
-   "ngsl": 89.7,
-   "known": {
-    "500": 66.3,
-    "1000": 73.9,
-    "1500": 82.1,
-    "2000": 84.8,
-    "2500": 85.9
-   }
   }
  ]
 }
