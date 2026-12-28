@@ -23,6 +23,21 @@
  },
  "items": [
   {
+   "id": "ey-99a3733457",
+   "source": "ey",
+   "title": "Eight welfare benefits to increase by 23.5%, retroactive to July 2026",
+   "date": "2026-12-17",
+   "words": 290,
+   "ngsl": 85,
+   "known": {
+    "500": 60.4,
+    "1000": 68.8,
+    "1500": 71.7,
+    "2000": 76.7,
+    "2500": 82.5
+   }
+  },
+  {
    "id": "mofa-8f0a31f5ca",
    "source": "mofa",
    "title": "MOFA extends sincere congratulations to Israeli Prime Minister Eisenkot on taking office",
