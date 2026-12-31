@@ -23,6 +23,51 @@
  },
  "items": [
   {
+   "id": "mofa-eef0797871",
+   "source": "mofa",
+   "title": "MOFA response to media reports on message attributed to US President Trump concerning chip export control legislation",
+   "date": "2026-12-28",
+   "words": 370,
+   "ngsl": 89,
+   "known": {
+    "500": 61.3,
+    "1000": 71.3,
+    "1500": 78.4,
+    "2000": 83.2,
+    "2500": 85.2
+   }
+  },
+  {
+   "id": "mofa-9438b55647",
+   "source": "mofa",
+   "title": "MOFA strongly condemns Chinese government vessels for violating international conventions and harassing ships in Taiwan’s eastern EEZ",
+   "date": "2026-12-27",
+   "words": 240,
+   "ngsl": 84.6,
+   "known": {
+    "500": 54.7,
+    "1000": 64.7,
+    "1500": 73.1,
+    "2000": 79.1,
+    "2500": 82.1
+   }
+  },
+  {
+   "id": "mofa-4574278889",
+   "source": "mofa",
+   "title": "MOFA strongly refutes false claims regarding Taiwan in statement by São Tomé and Príncipe",
+   "date": "2026-12-26",
+   "words": 235,
+   "ngsl": 83.8,
+   "known": {
+    "500": 61.3,
+    "1000": 70.6,
+    "1500": 77.5,
+    "2000": 79.9,
+    "2500": 81.4
+   }
+  },
+  {
    "id": "mofa-a3f890e5f2",
    "source": "mofa",
    "title": "MOFA joins international alliance of democracies in concern over case of Jimmy Lai",
@@ -35,6 +80,36 @@
     "1500": 84,
     "2000": 87,
     "2500": 88.8
+   }
+  },
+  {
+   "id": "mofa-784052862b",
+   "source": "mofa",
+   "title": "MOFA response to Japanese government’s publication of three strategic documents",
+   "date": "2026-12-24",
+   "words": 264,
+   "ngsl": 86,
+   "known": {
+    "500": 57.9,
+    "1000": 70.1,
+    "1500": 77.4,
+    "2000": 81.9,
+    "2500": 83.3
+   }
+  },
+  {
+   "id": "ey-1956b26596",
+   "source": "ey",
+   "title": "New measures to enhance public welfare take effect January 2027",
+   "date": "2026-12-24",
+   "words": 347,
+   "ngsl": 87.8,
+   "known": {
+    "500": 66.1,
+    "1000": 76.8,
+    "1500": 82.4,
+    "2000": 85.6,
+    "2500": 86.2
    }
   },
   {
@@ -1085,36 +1160,6 @@
     "1500": 83.2,
     "2000": 86.6,
     "2500": 89.1
-   }
-  },
-  {
-   "id": "ey-52beb5b433",
-   "source": "ey",
-   "title": "Minimum wage rises for 11th straight year, benefiting 2.61 million workers",
-   "date": "2026-10-01",
-   "words": 210,
-   "ngsl": 90.9,
-   "known": {
-    "500": 65.6,
-    "1000": 75.8,
-    "1500": 77.4,
-    "2000": 85.5,
-    "2500": 87.1
-   }
-  },
-  {
-   "id": "ey-3331bf4b52",
-   "source": "ey",
-   "title": "Premier urges swift passage of supplementary budget to stabilize energy prices",
-   "date": "2026-10-01",
-   "words": 302,
-   "ngsl": 82,
-   "known": {
-    "500": 54.5,
-    "1000": 66.7,
-    "1500": 75.3,
-    "2000": 79.2,
-    "2500": 81.6
    }
   }
  ]
